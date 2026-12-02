@@ -21,7 +21,7 @@ L'objectif est de faire une analyse de données et un system de machine learning
 
 **Sommaire**
 
-A. Analyse univariée 
+A. Analyse univariée (test)
 
 B. Analyse bivariée
 
